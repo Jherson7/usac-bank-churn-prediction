@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/jhersonsazo/Documents/Maestria/Curso%20Sae%20Sap/proyectos/Intro_DS-ML/proyecto/mlruns/916645623070556792/bb98d302cb5d4fe5909965a21c2cf9ee/artifacts
+end_time: 1774564333581
+entry_point_name: ''
+experiment_id: '916645623070556792'
+lifecycle_stage: active
+run_id: bb98d302cb5d4fe5909965a21c2cf9ee
+run_name: decision_tree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774564332310
+status: 3
+tags: []
+user_id: jhersonsazo

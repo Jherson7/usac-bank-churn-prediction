@@ -1,0 +1,22 @@
+artifact_path: file:///Users/jhersonsazo/Documents/Maestria/Curso%20Sae%20Sap/proyectos/Intro_DS-ML/proyecto/mlruns/916645623070556792/models/m-56e1869732e840e58f42045b0b01548d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.9.6
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.1.4
+model_id: m-56e1869732e840e58f42045b0b01548d
+model_size_bytes: 1109
+model_uuid: m-56e1869732e840e58f42045b0b01548d
+prompts: null
+run_id: d42c9c8f0cc54adaa5e0a1abacdefdba
+utc_time_created: '2026-03-26 22:31:49.668656'

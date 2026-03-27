@@ -1,0 +1,10 @@
+artifact_location: file:///Users/jhersonsazo/Documents/Maestria/Curso%20Sae%20Sap/proyectos/Intro_DS-ML/proyecto/mlruns/916645623070556792/models/m-f50722a630d74ddebab2db59e9721c1e/artifacts
+creation_timestamp: 1774564326527
+experiment_id: '916645623070556792'
+last_updated_timestamp: 1774564328052
+model_id: m-f50722a630d74ddebab2db59e9721c1e
+model_type: null
+name: model
+source_run_id: 9751b4f613044c58bdce03e401bd4c49
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/jhersonsazo/Documents/Maestria/Curso%20Sae%20Sap/proyectos/Intro_DS-ML/proyecto/mlruns/916645623070556792/d42c9c8f0cc54adaa5e0a1abacdefdba/artifacts
+end_time: 1774564311327
+entry_point_name: ''
+experiment_id: '916645623070556792'
+lifecycle_stage: active
+run_id: d42c9c8f0cc54adaa5e0a1abacdefdba
+run_name: logistic_regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774564309629
+status: 3
+tags: []
+user_id: jhersonsazo
